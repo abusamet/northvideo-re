@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="northvideo-re"
+version="0.1.0"
+description="Advanced video reverse engineering toolkit: container parsing, scene/GOP analysis, fingerprints"
+readme="README.md"
+requires-python=">=3.11"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+[project.scripts]
+northvideo-re="northvideo_re.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
